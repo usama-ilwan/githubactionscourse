@@ -11,4 +11,12 @@ jobs:
     steps:
       - name: print a wellcome massage
         run: echo 'Hello there'
-  
+       
+      - name: check out repository
+        uses: actions/checkout@v7.0.0
+      
+      - name: listing project files
+        run : ls -la
+
+      
+        
